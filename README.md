@@ -3,20 +3,22 @@
   <img src="./assets/profile-light.svg" width="100%" alt="Musuyin — DevOps Engineer · Cloud Infrastructure">
 </picture>
 
-My background is in computer science at East China Normal University. I like building tools I can use myself, and I have a soft spot for BanG Dream!
+[![Blog: Musuyin](https://img.shields.io/badge/Blog-Musuyin-8c36db?style=flat)](https://musuyin.github.io/)
+[![Bilibili: Musuyin](https://img.shields.io/badge/Bilibili-木素音Void-ff69b4?style=flat)](https://space.bilibili.com/141399783)
 
-## Selected projects
+## Recent blog posts
 
-- [**k8s-pod-monitor**](https://github.com/musuyin/k8s-pod-monitor) — A Go tool for monitoring Kubernetes pods.
-- [**so-account**](https://github.com/musuyin/so-account) — A personal finance app for tracking spending and account balances.
-
-**Toolkit**　Go · Linux · MySQL
-
-[Personal blog](https://musuyin.github.io/) · [Bilibili](https://space.bilibili.com/141399783)
+<!-- feed start -->
+- Nov 11 - [计算机科学学习地图](https://musuyin.github.io/notes/computer-science/)
+- Nov 11 - [智能体学习索引](https://musuyin.github.io/notes/computer-science/agent/)
+- Nov 11 - [后端开发学习索引](https://musuyin.github.io/notes/computer-science/backend/)
+- Nov 11 - [云平台与运维学习索引](https://musuyin.github.io/notes/computer-science/cloud/)
+- Nov 11 - [前端开发学习索引](https://musuyin.github.io/notes/computer-science/frontend/)
+<!-- feed end -->
 
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/musuyin/musuyin/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/musuyin/musuyin/output/github-contribution-grid-snake.svg" alt="A snake tracing my GitHub contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/musuyin/musuyin/output/profile-3d-contrib/profile-night-rainbow.svg">
+  <img src="https://raw.githubusercontent.com/musuyin/musuyin/output/profile-3d-contrib/profile-gitblock.svg" alt="Contribution">
 </picture>
