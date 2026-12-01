@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-  <img src="./assets/profile-light.svg" width="100%" alt="Musuyin — DevOps Engineer · Cloud Infrastructure">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.gif">
+  <img src="./assets/profile-light.gif" width="100%" alt="Musuyin">
 </picture>
 
-My background is in computer science at East China Normal University. I like building tools I can use myself, and I have a soft spot for BanG Dream!
+
 
 ## Selected projects
 

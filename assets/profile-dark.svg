@@ -1,23 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title desc">
-  <title id="title">Musuyin · DevOps Engineer · Cloud Infrastructure</title>
-  <desc id="desc">A guitar cable loops into the letter M beside Musuyin’s name.</desc>
-  <defs>
-    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="6" cy="6" r="1" fill="#415064"/>
-    </pattern>
-  </defs>
+  <title id="title">Musuyin</title>
+  <desc id="desc">A hand-lettered Musuyin signature with a small heart drawn by a feather quill.</desc>
   <rect width="960" height="248" rx="18" fill="#142335"/>
-  <rect x="617" y="24" width="319" height="200" rx="6" fill="url(#dots)"/>
-  <path d="M40 35h30" stroke="#fb809a" stroke-width="5"/>
-  <text x="38" y="145" fill="#f3ecdf" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="99" letter-spacing="-5">Musuyin</text>
-  <text x="44" y="195" fill="#f3ecdf" font-family="'Courier New', monospace" font-size="22">DevOps Engineer · Cloud Infrastructure</text>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M609 179c40 13 57 2 71-39l25-74q5-14 12 0l31 74q3 8 8 0l44-79q8-14 10 1l10 87c4 36 27 43 48 22 15-15 16-35 4-39-15-6-26 14-13 25l21 15" stroke="#f3ecdf" stroke-width="8"/>
-    <path d="m866 162 14 10" stroke="#fb809a" stroke-width="8"/>
+  <g fill="#f3ecdf">
+    <path fill="none" stroke="#f3ecdf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="
+      M 143 137 C 138 126 120 130 123 144 C 127 163 153 164 164 146
+C 178 123 187 85 199 62 C 201 59 203 58 204 63
+C 208 85 212 124 222 141 C 244 116 276 76 298 60
+C 303 56 308 56 305 65 C 298 91 273 144 286 156
+C 297 166 315 144 324 130
+      C 330 120 336 110 340 105 C 334 121 315 148 324 156
+C 336 166 363 127 377 104 C 369 123 353 149 361 156
+C 367 162 382 148 391 137
+      C 403 123 411 110 417 101 C 412 120 432 134 417 151
+C 408 162 390 163 390 153 C 390 146 399 145 408 149
+C 427 161 449 127 463 107
+      C 458 121 437 149 447 157 C 458 166 486 128 501 104
+C 494 122 477 150 485 157 C 496 166 521 127 538 106
+      C 533 120 515 148 525 155 C 539 165 563 129 581 103
+C 567 135 553 179 533 193 C 516 205 506 192 519 177
+C 530 164 552 157 571 150 C 593 142 610 118 621 105
+      C 615 123 596 148 605 156 C 618 166 644 127 659 105
+      C 653 120 644 142 637 156 C 653 134 679 101 693 104
+C 709 108 674 146 684 155 C 701 171 725 132 741 138
+C 752 142 743 158 758 156"/>
+    <path d="M 204 63 C 211 72 216 119 222 141 C 210 134 204 91 204 63 Z
+      M 298 60 C 311 48 313 58 309 72 C 301 98 278 145 286 156 C 267 147 287 103 298 75 C 304 60 304 56 298 60 Z
+      M 340 105 C 340 116 318 148 324 156 C 309 148 327 122 340 105 Z
+      M 377 104 C 375 119 353 149 361 156 C 348 151 358 129 377 104 Z
+      M 417 101 C 414 120 437 136 420 153 C 414 160 405 162 399 160 C 419 155 420 139 414 125 C 411 116 413 108 417 101 Z
+      M 463 107 C 459 124 440 149 447 157 C 431 151 447 125 463 107 Z
+      M 501 104 C 498 120 478 150 485 157 C 470 151 484 126 501 104 Z
+      M 538 106 C 536 122 516 148 525 155 C 509 151 521 127 538 106 Z
+      M 581 103 C 577 123 553 180 533 193 C 548 176 556 147 568 124 C 572 116 576 108 581 103 Z
+      M 621 105 C 620 118 597 149 605 156 C 590 149 603 127 621 105 Z
+      M 659 105 C 657 120 645 144 637 156 C 636 151 645 126 659 105 Z
+      M 693 104 C 714 104 679 146 684 155 C 670 150 691 122 693 111 C 694 108 694 106 693 104 Z"/>
+    <path d="M 628 91 C 622 92 624 83 630 79 C 636 76 635 85 628 91 Z"/>
   </g>
-  <g transform="translate(880 172) rotate(36)">
-    <rect x="-1" y="-7" width="23" height="14" rx="3" fill="#fb809a"/>
-    <path d="M22 0h20l4-2 4 2-4 2" fill="none" stroke="#f3ecdf" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M34-2v4" stroke="#142335" stroke-width="2"/>
+  <path d="M 758 156 C 753.000 150.000 738.000 139.000 741.000 130.000 C 744.000 120.000 754.000 123.000 758.000 132.000 C 763.000 121.000 776.000 119.000 778.000 129.000 C 781.000 138.000 767.000 150.000 758.000 156.000" fill="none" stroke="#fb809a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(27.000 -11.000) rotate(12.00 757 158)">
+    <path fill="#fb809a" d="M756 157 C769 144 782 126 793 112 C804 97 814 85 825 75       C813 84 803 94 794 104 C784 116 775 129 768 141       C766 131 770 120 778 109 L785 111 L783 104       C795 92 812 78 837 65 C830 80 824 91 816 101 L805 105       L812 106 C801 119 790 127 780 133 L774 141 C767 150 762 155 758 159 Z"/>
   </g>
 </svg>
