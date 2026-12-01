@@ -1,0 +1,45 @@
+name: 3D contribution calendar
+
+on:
+  schedule:
+    # Monday at 00:00 UTC (08:00 Asia/Shanghai).
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-3d-contributions
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v5
+
+      - name: Generate contribution calendars
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Prepare light and dark calendars
+        run: |
+          mkdir -p dist/profile-3d-contrib
+          cp profile-3d-contrib/profile-gitblock.svg dist/profile-3d-contrib/
+          cp profile-3d-contrib/profile-night-rainbow.svg dist/profile-3d-contrib/
+
+      - name: Publish calendars to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+          commit_message: "chore: update 3D contribution calendars"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
