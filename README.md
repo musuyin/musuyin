@@ -9,11 +9,7 @@
 ## Recent blog posts
 
 <!-- feed start -->
-- Nov 11 - [计算机科学学习地图](https://musuyin.github.io/notes/computer-science/)
-- Nov 11 - [智能体学习索引](https://musuyin.github.io/notes/computer-science/agent/)
-- Nov 11 - [后端开发学习索引](https://musuyin.github.io/notes/computer-science/backend/)
-- Nov 11 - [云平台与运维学习索引](https://musuyin.github.io/notes/computer-science/cloud/)
-- Nov 11 - [前端开发学习索引](https://musuyin.github.io/notes/computer-science/frontend/)
+- Dec 03 - [Keep Away from Maimai](https://musuyin.github.io/notes/blog/life/2026-12-03-cut-ties/)
 <!-- feed end -->
 
 ---
